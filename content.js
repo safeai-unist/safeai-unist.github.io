@@ -708,8 +708,7 @@ window.LAB_DATA = {
         "assets/memory-0-0.jpg",
         "assets/memory-0-1.jpg",
         "assets/memory-0-2.jpg",
-        "assets/memory-0-3.jpg",
-        "assets/memory-0-4.jpg"
+        "assets/memory-0-3.jpg"
       ]
     },
 
