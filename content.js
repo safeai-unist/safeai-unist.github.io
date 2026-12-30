@@ -238,6 +238,7 @@ window.LAB_DATA = {
     },
     {
       "title": "LogoGate: Object-Aware Logo-Exposure Backdoor Attack for Text-to-Image Models",
+      "paperUrl": "https://doi.org/10.1145/3799682.3840667",
       "authors": "Jieun Yun, Sangah Park, and Saerom Park†",
       "venue": "CIKM",
       "year": 2026,
@@ -249,6 +250,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Seq2Synth: Benchmarking Temporal Fidelity in Synthetic Sequential Tabular Data",
+      "paperUrl": "https://doi.org/10.1145/3799682.3841108",
       "topics": ["learning"],
       "authors": "Kiwan Kwon*, Kangmin Kim*, Hojin Lee, Yeseong Jung, Hyeongwoo Kong, Vamsi K. Potluru, Saerom Park†, and Yongjae Lee†",
       "venue": "CIKM",
@@ -261,6 +263,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Unlearning's Blind Spots: Over-Unlearning and Prototypical Relearning Attack",
+      "paperUrl": "https://arxiv.org/abs/2506.01318",
       "topics": ["security"],
       "authors": "SeungBum Ha, Saerom Park†, and Sung Whan Yoon†",
       "venue": "ICML",
@@ -272,6 +275,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Proactive Defense Benchmark against Deepfake Generation",
+      "paperUrl": "https://icml.cc/virtual/2026/poster/62016",
+      "githubUrl": "https://github.com/proactivedefensebenchmark/proactivedefensebenchmark",
       "topics": ["security"],
       "authors": "Joonhyuk Baek*, Wonjune Seo*, Jaeyun Kim, Saerom Park†, and Hoki Kim†",
       "venue": "ICML",
@@ -283,6 +288,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Multi-modal guided super-resolution thermal imaging for coal pile monitoring",
+      "paperUrl": "https://doi.org/10.1016/j.jestch.2026.102312",
       "topics": ["learning"],
       "authors": "Sunah Jung, Saerom Park, Jaeyun Kim†, and Hyuk Lee†",
       "venue": "Engineering Science and Technology, an International Journal",
@@ -305,6 +311,7 @@ window.LAB_DATA = {
     },
     {
       "title": "MER-SoLa: Confusion-based soft labeling for Multimodal Emotion Recognition",
+      "paperUrl": "https://doi.org/10.1145/3746270.3760220",
       "topics": ["learning"],
       "authors": "Jieun Yun, Hojin Lee, Kiwan Kwon, Jaeyun Kim†, and Saerom Park†",
       "venue": "MRAC Workshop @ ACM MM",
@@ -316,6 +323,7 @@ window.LAB_DATA = {
     },
     {
       "title": "MIG-COW: Transferable Adversarial Attacks on Deepfake Detectors via Gradient Decomposition",
+      "paperUrl": "https://dl.acm.org/doi/abs/10.1145/3746027.3761986",
       "topics": ["security"],
       "authors": "Wonjune Seo*, Joonhyuk Baek*, Yeseong Jung*, and Saerom Park†",
       "venue": "ACM MM",
@@ -327,6 +335,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Verifiable computation over encrypted data via MPC-in-the-head zero-knowledge proofs",
+      "paperUrl": "https://doi.org/10.1007/s10207-024-00941-w",
       "topics": ["privacy"],
       "authors": "Joohee Lee, Sangrae Cho, Soohyung Kim, and Saerom Park†",
       "venue": "International Journal of Information Security",
@@ -338,6 +347,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-preserving Inference Resistant to Model Extraction Attacks",
+      "paperUrl": "https://doi.org/10.1016/j.eswa.2024.124830",
       "topics": ["privacy","security"],
       "authors": "Junyoug Byun, Yujin Choi, Jaewook Lee, and Saerom Park†",
       "venue": "Expert Systems With Applications",
@@ -349,6 +359,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient Privacy-Preserving Counting Method with Homomorphic Encryption",
+      "paperUrl": "https://doi.org/10.1007/978-981-96-5566-3_7",
       "topics": ["privacy"],
       "authors": "Jaeyun Kim, Jieun Yun, Jung Hee Cheon†, and Saerom Park†",
       "venue": "ICISC",
@@ -360,6 +371,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-Preserving Embedding via Look-up Table Evaluation with Homomorphic Encryption",
+      "paperUrl": "https://proceedings.mlr.press/v235/kim24ab.html",
       "topics": ["privacy"],
       "authors": "Jaeyun Kim, Saerom Park, Joohee Lee†, and Jung-Hee Cheon†",
       "venue": "ICML",
@@ -371,6 +383,7 @@ window.LAB_DATA = {
     },
     {
       "title": "The SaTML'24 CNN Interpretability Competition: New Innovations for Concept-Level Interpretability",
+      "paperUrl": "https://arxiv.org/abs/2404.02949",
       "topics": ["learning"],
       "authors": "Casper, S., Yun, J., Baek, J., Jung, Y., Kim, M., Kwon, K. Park, S et al",
       "venue": "SaTML",
@@ -382,6 +395,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Fair Sampling in Diffusion Models through Switching Mechanism",
+      "paperUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/30202",
       "topics": ["fairness"],
       "authors": "Yujin Choi, Jinseong Park, Hoki Kim, Jaewook Lee, and Saerom Park†",
       "venue": "AAAI",
@@ -393,6 +407,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient Differentially Private Kernel Support Vector Classifier for Multi-class Classification",
+      "paperUrl": "https://doi.org/10.1016/j.ins.2022.10.075",
       "topics": ["privacy"],
       "authors": "Jinseong Park, Yujin Choi, Junyoung Byun, Jaewook Lee, and Saerom Park†",
       "venue": "Information Sciences",
@@ -404,6 +419,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-preserving Fair Learning of Support Vector Machine with Homomorphic Encryption",
+      "paperUrl": "https://doi.org/10.1145/3485447.3512252",
       "topics": ["privacy","fairness"],
       "authors": "Saerom Park, Junyoung Byun, and Joohee Lee",
       "venue": "WWW",
@@ -415,6 +431,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Fairness Audit of Machine Learning Models with Confidential Computing",
+      "paperUrl": "https://doi.org/10.1145/3485447.3512244",
       "topics": ["fairness"],
       "authors": "Saerom Park*, Sungmin Kim*, and Yeon-sup Lim",
       "venue": "WWW",
@@ -426,6 +443,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient homomorphic encryption framework for privacy-preserving regression",
+      "paperUrl": "https://doi.org/10.1007/s10489-022-04015-z",
       "topics": ["privacy"],
       "authors": "Junyoung Byun, Saerom Park, Yujin Choi, and Jaewook Lee",
       "venue": "Applied Intelligence",
@@ -437,6 +455,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient Generation of Program Execution Hash",
+      "paperUrl": "https://doi.org/10.1109/ACCESS.2022.3181283",
       "topics": ["security"],
       "authors": "Eunyeong Ahn, Sunjin Kim, Saerom Park, Jong-Uk Hou, and Daehee Jang",
       "venue": "IEEE Access",
@@ -448,6 +467,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Stability Analysis of Denoising Autoencoder based on Dynamical Projection System",
+      "paperUrl": "https://doi.org/10.1109/TKDE.2020.3010277",
       "topics": ["learning"],
       "authors": "Saerom Park and Jaewook Lee",
       "venue": "IEEE Transactions on Knowledge Data Engineering",
@@ -459,6 +479,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-Preserving Evaluation for Support Vector Clustering",
+      "paperUrl": "https://doi.org/10.1049/ell2.12047",
       "topics": ["privacy"],
       "authors": "Junyoung Byun, Jaewook Lee, and Saerom Park†",
       "venue": "Electronics Letters",
@@ -470,6 +491,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Lipschitz-Certifiable Training with a Tight Outer Bound",
+      "paperUrl": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/c46482dd5d39742f0bfd417b492d0e8e-Abstract.html",
+      "githubUrl": "https://github.com/sungyoon-lee/bcp",
       "topics": ["security"],
       "authors": "Sungyoon Lee, Jaewook Lee, and Saerom Park†",
       "venue": "NeurIPS",
@@ -481,6 +504,7 @@ window.LAB_DATA = {
     },
     {
       "title": "HE-Friendly Algorithm for Privacy-Preserving SVM Training",
+      "paperUrl": "https://doi.org/10.1109/ACCESS.2020.2981818",
       "topics": ["privacy"],
       "authors": "Saerom Park, Junyoung Byun, Joohee Lee, Jung-Hee Choen, and Jaewook Lee",
       "venue": "IEEE Access",
@@ -492,6 +516,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Semi-supervised Distributed Representation of documents for Sentiment Analysis",
+      "paperUrl": "https://doi.org/10.1016/j.neunet.2019.08.001",
       "topics": ["learning"],
       "authors": "Saerom Park, Jaewook Lee, and Kyoungok Kim",
       "venue": "Neural Networks",
@@ -503,6 +528,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy- Preserving Support Vector Machine with Fully-Homomorphic Encryption",
+      "paperUrl": "https://ceur-ws.org/Vol-2301/paper_35.pdf",
       "topics": ["privacy"],
       "authors": "Saerom Park, Jaeyun Kim, Joohee Lee, Junyoung Byun, Jung-Hee Cheon, and Jaewook Lee",
       "venue": "AAAI",
@@ -514,6 +540,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Loss-driven Ensemble Deep Learning for Online Time Series Analysis",
+      "paperUrl": "https://www.mdpi.com/2071-1050/11/12/3489",
       "topics": ["learning"],
       "authors": "Hyungjin Ko, Jaewook Lee, Junyoung Byun, Bumho Son, and Saerom Park†",
       "venue": "Sustainability",
@@ -525,6 +552,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Learning of indiscriminate distributions of document embeddings for domain adaptation",
+      "paperUrl": "https://doi.org/10.3233/IDA-184131",
       "topics": ["learning"],
       "authors": "Saerom Park, Woojin Lee, and Jaewook Lee",
       "venue": "Intelligent Data Analysis",
@@ -536,6 +564,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Learning Representative Exemplars Using Gaussian Process Regression",
+      "paperUrl": "https://doi.org/10.1016/j.patcog.2017.09.002",
       "topics": ["learning"],
       "authors": "Youngdoo Son, Sujee Lee, Saerom Park, and Jaewook Lee",
       "venue": "Pattern Recognition",
@@ -547,6 +576,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Defensive denoising methods against adversarial attack",
+      "paperUrl": "https://www.kdd.org/kdd2018/files/deep-learning-day/DLDay18_paper_33.pdf",
       "topics": ["security"],
       "authors": "Sungyoon Lee, Saerom Park, and Jaewook Lee",
       "venue": "KDD Workshop",
@@ -558,6 +588,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Information-based Boundary Equilibrium Generative Adversarial Networks with Interpretable Representation Learning",
+      "paperUrl": "https://doi.org/10.1155/2018/6465949",
       "topics": ["learning"],
       "authors": "Junghoon Hah, Jaewook Lee, Woojin Lee, and Saerom Park†",
       "venue": "Computational Intelligence and Neuroscience",
@@ -569,6 +600,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Instance Weighting Domain Adaptation Using Distance Kernel",
+      "paperUrl": "https://doi.org/10.7232/iems.2018.17.2.334",
       "topics": ["learning"],
       "authors": "Woojin Lee, Jaewook Lee, and Saerom Park†",
       "venue": "IEMS",
@@ -580,6 +612,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Inductive ensemble clustering using kernel support matching",
+      "paperUrl": "https://doi.org/10.1049/el.2017.2159",
       "topics": ["learning"],
       "authors": "Saerom Park, Junghoon Hah, and Jaewook Lee",
       "venue": "Electronics Letters",
@@ -613,6 +646,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Predicting Market Impact Costs Using Nonparametric Machine Learning Models",
+      "paperUrl": "https://doi.org/10.1371/journal.pone.0150243",
       "topics": ["learning"],
       "authors": "Saerom Park, Jaewook Lee, and Youngdoo Son",
       "venue": "PloS one",
@@ -736,6 +770,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Secure Training Support Vector Machine with Partial Sensitive Part",
+      "paperUrl": "https://doi.org/10.9708/jksci.2021.26.04.001",
       "topics": ["privacy"],
       "authors": "Saerom Park",
       "venue": "Journal of The Korea Society of Computer and Information",
@@ -747,6 +782,7 @@ window.LAB_DATA = {
     },
     {
       "title": "An Efficient Deep Learning Ensemble Using a Distribution of Label Embedding",
+      "paperUrl": "https://doi.org/10.9708/jksci.2021.26.01.027",
       "topics": ["learning"],
       "authors": "Saerom Park",
       "venue": "Journal of The Korea Society of Computer and Information",
@@ -987,3 +1023,104 @@ window.LAB_DATA = {
     }
   ]
 };
+
+// Topic IDs also connect publications to Related Work.
+window.LAB_DATA.researchTopics = [
+  {
+    id: 'privacy',
+    shortTitle: 'Privacy',
+    intro:
+      'How can we use sensitive data without unnecessarily exposing the people and organizations behind it? We study learning and inference methods that integrate privacy and security into the computational process.',
+    detail:
+      'Our interests include homomorphic encryption, secure computation, and differential privacy. We examine how these approaches interact with model design, computational efficiency, and the information revealed by model outputs. Privacy is considered across the workflow, from training and representation learning to inference and statistical analysis.',
+    color: '#087f8c',
+    label: '01 / PRIVACY',
+    title: 'Privacy-Preserving ML',
+    tagline: 'Learn from data. Protect what is sensitive.',
+    question: 'How can models learn from sensitive data without exposing personal records?',
+    methods: [
+      [
+        'Encrypted computation',
+        'Use homomorphic encryption or secure computation to analyze data without exposing individual inputs.',
+      ],
+      ['Differential privacy', 'Limit what a model or statistic can reveal about any one person.'],
+      ['Federated learning', 'Train a shared model while each organization keeps its raw data on site.'],
+      ['Machine unlearning', 'Reduce the influence of deleted records on a trained model.'],
+    ],
+  },
+  {
+    id: 'fairness',
+    shortTitle: 'Fairness',
+    intro:
+      'An accurate model can still behave differently across populations. We study how to examine these differences and how fairness requirements can be evaluated alongside privacy and security constraints.',
+    detail:
+      'Our work connects fairness-aware learning with verification and certification. Rather than relying only on a single aggregate score, we consider the choice of fairness criteria, the data used for evaluation, and the assumptions behind an assessment. A central question is how to audit models while protecting confidential information.',
+    color: '#6953ab',
+    label: '02 / FAIRNESS',
+    title: 'Fairness-Aware ML',
+    tagline: 'Examine who benefits—and who is left behind.',
+    question: 'How can we narrow gaps in error rates across groups?',
+    methods: [
+      ['Fairness verification', 'Check whether differences in error rates stay within a chosen limit.'],
+      [
+        'Confidential auditing',
+        'Compare outcomes while protecting sensitive attributes and model parameters.',
+      ],
+      ['Fair learning', 'Adjust training to reduce disparities and measure the effect on accuracy.'],
+    ],
+  },
+  {
+    id: 'security',
+    shortTitle: 'Security',
+    intro:
+      'Machine learning systems can be attacked through their inputs, training data, and interfaces. We investigate these vulnerabilities to better understand when models fail and how defenses should be evaluated.',
+    detail:
+      'Research interests include adversarial attacks, poisoning and backdoor attacks, model extraction, and the security of generative models. We consider the attacker’s capabilities and objectives, how attacks transfer between settings, and whether a defense remains effective under meaningful changes to the threat model.',
+    color: '#b85c34',
+    label: '03 / SECURITY',
+    title: 'Security-Enhanced ML',
+    tagline: 'Understand attacks. Build stronger defenses.',
+    question: 'How can we detect and prevent attacks on machine learning models?',
+    methods: [
+      ['Robustness and backdoors', 'Test how small input changes or hidden triggers affect predictions.'],
+      ['Model extraction', 'Measure how much of a model’s behavior its predictions reveal.'],
+      [
+        'Generative model security',
+        'Test whether detectors can identify manipulated images from different generators.',
+      ],
+    ],
+  },
+  {
+    id: 'learning',
+    shortTitle: 'Statistical Learning',
+    intro:
+      'Models often encounter data that differs from the data used to develop them. We study representations and learning methods that help us reason about these changes and make better use of information across domains.',
+    detail:
+      'Our interests include deep representation learning, transfer learning, and statistical analysis. We explore how the structure of a learned representation relates to the task and data distribution, and how information from one domain can support learning in another. These questions connect statistical foundations with the broader goal of reliable AI.',
+    color: '#26764d',
+    label: '04 / LEARNING',
+    title: 'Statistical Learning',
+    tagline: 'Understand representations across changing data.',
+    question: 'Which patterns remain useful when the task or data changes?',
+    methods: [
+      ['Representation learning', 'Identify features that capture meaningful patterns in the data.'],
+      ['Transfer learning', 'Reuse knowledge from one task to learn another with fewer labeled examples.'],
+      [
+        'Domain adaptation',
+        'Adjust a model to handle data from a new setting, such as a different hospital.',
+      ],
+    ],
+  },
+];
+window.LAB_DATA.highlightedAuthors = [
+  'Saerom Park',
+  'Yugyeong Choi',
+  'Jieun Yun',
+  'Joonhyuk Baek',
+  'Kiwan Kwon',
+  'Hojin Lee',
+  'Jaeyun Kim',
+  'Yeseong Jung',
+  'Wonjune Seo',
+  'Sangah Park',
+];
