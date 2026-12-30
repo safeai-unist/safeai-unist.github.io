@@ -4,7 +4,9 @@
 window.LAB_DATA = {
   "home": {
     "bannerImage": "assets/banner.jpg",
-    "bannerAlt": "UNIST Safe AI Lab",
+    "bannerAlt": "UNIST Safe AI Lab group photo",
+    "contactPhoto": "assets/banner.jpg",
+    "contactAlt": "UNIST Safe AI Lab group photo",
     "bannerPosition": "center center",
     "affiliation": "DEPARTMENT OF INDUSTRIAL ENGINEERING and AIGS · UNIST",
     "eyebrow": "AI and Security",
@@ -45,6 +47,7 @@ window.LAB_DATA = {
       "people": [
         {
           "name": "Jieun Yun",
+          "role": "Ph.D. Candidate",
           "interest": "Federated Learning; Backdoor Attacks",
           "period": "2024.03 – Present",
           "email": "dbswldms316@unist.ac.kr",
@@ -52,6 +55,8 @@ window.LAB_DATA = {
         },
         {
           "name": "Joonhyuk Baek",
+          "labRole": "Lab Manager",
+          "role": "Ph.D. Candidate",
           "interest": "Deepfakes; Adversarial Attacks",
           "period": "2024.03 – Present",
           "email": "jjhk7330@unist.ac.kr",
@@ -59,10 +64,19 @@ window.LAB_DATA = {
         },
         {
           "name": "Hojin Lee",
+          "role": "Ph.D. Student",
           "interest": "Safety Alignment",
           "period": "2026.03 – Present",
           "email": "hojin0627@unist.ac.kr",
           "photo": "assets/member-3.jpg"
+        },
+        {
+          "name": "Sangah Park",
+          "role": "Ph.D. Student",
+          "interest": "Agentic AI",
+          "period": "2026.01 – Present",
+          "email": "ivory4326@unist.ac.kr",
+          "photo": "assets/member-6.jpg"
         }
       ]
     },
@@ -71,10 +85,19 @@ window.LAB_DATA = {
       "people": [
         {
           "name": "Kiwan Kwon",
+          "role": "M.S. Candidate",
           "interest": "Adversarial Attacks; LLM Hallucination",
           "period": "2025.03 – Present",
           "email": "kkgreenbean@gmail.com",
           "photo": "assets/member-4.jpg"
+        },
+        {
+          "name": "Yugyeong Choi",
+          "role": "M.S. Student",
+          "interest": "LLM Safety",
+          "period": "2026.10 – Present",
+          "email": "xyukyeong@gmail.com",
+          "photo": "assets/yugyeong-choi.jpg"
         }
       ]
     },
@@ -84,16 +107,9 @@ window.LAB_DATA = {
         {
           "name": "Wonjune Seo",
           "interest": "Adversarial Attacks; Generative Models",
-          "period": "2024.09 – Present",
+          "period": "2024.04 – Present",
           "email": "wonjuneseo@unist.ac.kr",
           "photo": "assets/member-5.jpg"
-        },
-        {
-          "name": "Sangah Park",
-          "interest": "Agentic AI",
-          "period": "2026.01 – Present",
-          "email": "ivory4326@unist.ac.kr",
-          "photo": "assets/member-6.jpg"
         },
         {
           "name": "Gyeongwon Cho",
@@ -126,36 +142,42 @@ window.LAB_DATA = {
   ],
   "projects": [
     {
+      "image": "assets/projects/medicine.jpg",
       "title": "Establishment of a KUNIST Full-Cycle Convergence Platform to Cultivate K-PRISM Physician-Scientists and Medical Scientists Equipped with 5C Core Competencies",
       "description": "KHIDI · Co-Investigator",
       "period": "2026.04.01 - 2030.12.31",
       "status": "Ongoing"
     },
     {
+      "image": "assets/projects/industry.jpg",
       "title": "Development of technology for an intelligent AI data processing and learning platform specialized for industrial domains",
       "description": "IITP · Principal Investigator",
       "period": "2026.04.01 - 2030.12.31",
       "status": "Ongoing"
     },
     {
+      "image": "assets/projects/fellowship.jpg",
       "title": "AI Star Fellowship Support Program",
       "description": "IITP · Co-Investigator (Project1 - Leader)",
       "period": "2026.07.01 - 2031.12.31",
       "status": "Ongoing"
     },
     {
+      "image": "assets/projects/deepfake.jpg",
       "title": "D2 (Disinformation & Deepfake) Research Center",
       "description": "ITRC · Co-Investigator",
       "period": "2024.07.01 – 2031.12.31",
       "status": "Ongoing"
     },
     {
+      "image": "assets/projects/encryption.jpg",
       "title": "User-friendly and efficiency-optimized real-time homomorphic statistical analysis processing platform",
       "description": "Co-Investigator",
       "period": "2024.04.01 – 2026.12.31",
       "status": "Ongoing"
     },
     {
+      "image": "assets/projects/sensitive-data.jpg",
       "title": "Development of Trustworthy Training and Safety Evaluation Techniques for AI Systems Using Sensitive Data",
       "description": "Principal Investigator",
       "period": "2025.03.01 - 2028.02.29",
@@ -163,30 +185,35 @@ window.LAB_DATA = {
     },
   
     {
+      "image": "assets/projects/fairness.jpg",
       "title": "Development of Secure Fair Learning and Verification Technology Considering Vulnerabilities in Artificial Intelligence Deployment",
       "description": "Principal Investigator",
       "period": "2022.06.01 – 2025.02.28",
       "status": "Completed"
     },
     {
+      "image": "assets/projects/satellite.jpg",
       "title": "Development of technology for detailing (super-resolution) images and outputs of Cheonryang Satellite",
       "description": "Korea Meteorological Administration · Co-Investigator",
       "period": "2024.04.01 – 2024.11.30",
       "status": "Completed"
     },
     {
+      "image": "assets/projects/transfer.jpg",
       "title": "Development of Distribution-based Learning Method and Application Technique for Unsupervised Transfer Learning",
       "description": "Principal Investigator",
       "period": "2018.11 – 2021.10",
       "status": "Completed"
     },
     {
+      "image": "assets/projects/markets.jpg",
       "title": "Development of Big Data Domain Adaptation Technique for Emerging Financial Markets Analysis-I,II",
       "description": "NRF of Korea · Research Assistant",
       "period": "2016.06 – 2018.05",
       "status": "Completed"
     },
     {
+      "image": "assets/projects/trading.jpg",
       "title": "Development of Data Mining Technique for Real time Financial Markets Analysis-III,IV,V",
       "description": "NRF of Korea · Research Assistant",
       "period": "2013.05 – 2016.04",
@@ -195,8 +222,23 @@ window.LAB_DATA = {
   ],
   "publications": [
     {
+      "title": "ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models",
+      "authors": "Wonjune Seo, Minkyung Park, and Saerom Park†",
+      "venue": "ICLR",
+      "year": 2027,
+      "type": "Conference",
+      "scope": "International",
+      "selected": false,
+      "translated": false,
+      "paperUrl": "https://arxiv.org/abs/2611.32755",
+      "githubUrl": "https://github.com/seowonjune/ReQOR",
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "title": "LogoGate: Object-Aware Logo-Exposure Backdoor Attack for Text-to-Image Models",
-      "authors": "Jieun Yun, Sangah Park, Saerom Park†",
+      "authors": "Jieun Yun, Sangah Park, and Saerom Park†",
       "venue": "CIKM",
       "year": 2026,
       "type": "Conference",
@@ -207,7 +249,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Seq2Synth: Benchmarking Temporal Fidelity in Synthetic Sequential Tabular Data",
-      "authors": "Kiwan Kwon*, Kangmin Kim*, Hojin Lee, Yeseong Jung, Hyeongwoo Kong, Vamsi K. Potluru, Saerom Park†, Yongjae Lee†",
+      "topics": ["learning"],
+      "authors": "Kiwan Kwon*, Kangmin Kim*, Hojin Lee, Yeseong Jung, Hyeongwoo Kong, Vamsi K. Potluru, Saerom Park†, and Yongjae Lee†",
       "venue": "CIKM",
       "year": 2026,
       "type": "Conference",
@@ -218,7 +261,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Unlearning's Blind Spots: Over-Unlearning and Prototypical Relearning Attack",
-      "authors": "SeungBum Ha, Saerom Park†, Sung Whan Yoon†",
+      "topics": ["security"],
+      "authors": "SeungBum Ha, Saerom Park†, and Sung Whan Yoon†",
       "venue": "ICML",
       "year": 2026,
       "type": "Conference",
@@ -228,7 +272,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Proactive Defense Benchmark against Deepfake Generation",
-      "authors": "Joonhyuk Baek*, Wonjune Seo*, Jaeyun Kim, Saerom Park†, Hoki Kim†",
+      "topics": ["security"],
+      "authors": "Joonhyuk Baek*, Wonjune Seo*, Jaeyun Kim, Saerom Park†, and Hoki Kim†",
       "venue": "ICML",
       "year": 2026,
       "type": "Conference",
@@ -238,7 +283,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Multi-modal guided super-resolution thermal imaging for coal pile monitoring",
-      "authors": "Sunah Jung, Saerom Park, Jaeyun Kim†, Hyuk Lee†",
+      "topics": ["learning"],
+      "authors": "Sunah Jung, Saerom Park, Jaeyun Kim†, and Hyuk Lee†",
       "venue": "Engineering Science and Technology, an International Journal",
       "year": 2026,
       "type": "Journal",
@@ -248,7 +294,8 @@ window.LAB_DATA = {
     },
     {
       "title": "BaSTion: Backdoor Style Trigger Restoration Method via GANs and Style Transfer Networks",
-      "authors": "Jieun Yun, Yeseong Jung, Jaeyun Kim†, Saerom Park†",
+      "topics": ["security"],
+      "authors": "Jieun Yun, Yeseong Jung, Jaeyun Kim†, and Saerom Park†",
       "venue": "AICompS",
       "year": 2025,
       "type": "Conference",
@@ -258,8 +305,9 @@ window.LAB_DATA = {
     },
     {
       "title": "MER-SoLa: Confusion-based soft labeling for Multimodal Emotion Recognition",
-      "authors": "Jieun Yun, Hojin Lee, Kiwan Kwon, Jaeyun Kim†, Saerom Park†",
-      "venue": "ACM MM",
+      "topics": ["learning"],
+      "authors": "Jieun Yun, Hojin Lee, Kiwan Kwon, Jaeyun Kim†, and Saerom Park†",
+      "venue": "MRAC Workshop @ ACM MM",
       "year": 2025,
       "type": "Conference",
       "scope": "International",
@@ -268,7 +316,8 @@ window.LAB_DATA = {
     },
     {
       "title": "MIG-COW: Transferable Adversarial Attacks on Deepfake Detectors via Gradient Decomposition",
-      "authors": "Wonjune Seo*, Joonhyuk Baek*, Yeseong Jung*, Saerom Park†",
+      "topics": ["security"],
+      "authors": "Wonjune Seo*, Joonhyuk Baek*, Yeseong Jung*, and Saerom Park†",
       "venue": "ACM MM",
       "year": 2025,
       "type": "Conference",
@@ -278,7 +327,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Verifiable computation over encrypted data via MPC-in-the-head zero-knowledge proofs",
-      "authors": "Joohee Lee, Sangrae Cho, Soohyung Kim, Saerom Park†",
+      "topics": ["privacy"],
+      "authors": "Joohee Lee, Sangrae Cho, Soohyung Kim, and Saerom Park†",
       "venue": "International Journal of Information Security",
       "year": 2025,
       "type": "Journal",
@@ -288,6 +338,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-preserving Inference Resistant to Model Extraction Attacks",
+      "topics": ["privacy","security"],
       "authors": "Junyoug Byun, Yujin Choi, Jaewook Lee, and Saerom Park†",
       "venue": "Expert Systems With Applications",
       "year": 2024,
@@ -298,7 +349,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient Privacy-Preserving Counting Method with Homomorphic Encryption",
-      "authors": "Jaeyun Kim, Jieun Yun, Jung Hee Cheon†, Saerom Park†",
+      "topics": ["privacy"],
+      "authors": "Jaeyun Kim, Jieun Yun, Jung Hee Cheon†, and Saerom Park†",
       "venue": "ICISC",
       "year": 2024,
       "type": "Conference",
@@ -308,7 +360,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-Preserving Embedding via Look-up Table Evaluation with Homomorphic Encryption",
-      "authors": "Jaeyun Kim, Saerom Park, Joohee Lee†, Jung-Hee Cheon†",
+      "topics": ["privacy"],
+      "authors": "Jaeyun Kim, Saerom Park, Joohee Lee†, and Jung-Hee Cheon†",
       "venue": "ICML",
       "year": 2024,
       "type": "Conference",
@@ -318,6 +371,7 @@ window.LAB_DATA = {
     },
     {
       "title": "The SaTML'24 CNN Interpretability Competition: New Innovations for Concept-Level Interpretability",
+      "topics": ["learning"],
       "authors": "Casper, S., Yun, J., Baek, J., Jung, Y., Kim, M., Kwon, K. Park, S et al",
       "venue": "SaTML",
       "year": 2024,
@@ -328,7 +382,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Fair Sampling in Diffusion Models through Switching Mechanism",
-      "authors": "Yujin Choi, Jinseong Park, Hoki Kim, Jaewook Lee, Saerom Park†",
+      "topics": ["fairness"],
+      "authors": "Yujin Choi, Jinseong Park, Hoki Kim, Jaewook Lee, and Saerom Park†",
       "venue": "AAAI",
       "year": 2024,
       "type": "Conference",
@@ -338,6 +393,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient Differentially Private Kernel Support Vector Classifier for Multi-class Classification",
+      "topics": ["privacy"],
       "authors": "Jinseong Park, Yujin Choi, Junyoung Byun, Jaewook Lee, and Saerom Park†",
       "venue": "Information Sciences",
       "year": 2023,
@@ -348,7 +404,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-preserving Fair Learning of Support Vector Machine with Homomorphic Encryption",
-      "authors": "Saerom Park, Junyoung Byun and Joohee Lee",
+      "topics": ["privacy","fairness"],
+      "authors": "Saerom Park, Junyoung Byun, and Joohee Lee",
       "venue": "WWW",
       "year": 2022,
       "type": "Conference",
@@ -358,7 +415,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Fairness Audit of Machine Learning Models with Confidential Computing",
-      "authors": "Saerom Park*, Sungmin Kim* and Yeon-sup Lim",
+      "topics": ["fairness"],
+      "authors": "Saerom Park*, Sungmin Kim*, and Yeon-sup Lim",
       "venue": "WWW",
       "year": 2022,
       "type": "Conference",
@@ -368,6 +426,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient homomorphic encryption framework for privacy-preserving regression",
+      "topics": ["privacy"],
       "authors": "Junyoung Byun, Saerom Park, Yujin Choi, and Jaewook Lee",
       "venue": "Applied Intelligence",
       "year": 2022,
@@ -378,6 +437,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Efficient Generation of Program Execution Hash",
+      "topics": ["security"],
       "authors": "Eunyeong Ahn, Sunjin Kim, Saerom Park, Jong-Uk Hou, and Daehee Jang",
       "venue": "IEEE Access",
       "year": 2022,
@@ -388,6 +448,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Stability Analysis of Denoising Autoencoder based on Dynamical Projection System",
+      "topics": ["learning"],
       "authors": "Saerom Park and Jaewook Lee",
       "venue": "IEEE Transactions on Knowledge Data Engineering",
       "year": 2021,
@@ -398,7 +459,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy-Preserving Evaluation for Support Vector Clustering",
-      "authors": "Junyoung Byun, Jaewook Lee and Saerom Park†",
+      "topics": ["privacy"],
+      "authors": "Junyoung Byun, Jaewook Lee, and Saerom Park†",
       "venue": "Electronics Letters",
       "year": 2021,
       "type": "Journal",
@@ -408,7 +470,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Lipschitz-Certifiable Training with a Tight Outer Bound",
-      "authors": "Sungyoon Lee, Jaewook Lee and Saerom Park†",
+      "topics": ["security"],
+      "authors": "Sungyoon Lee, Jaewook Lee, and Saerom Park†",
       "venue": "NeurIPS",
       "year": 2020,
       "type": "Conference",
@@ -418,7 +481,8 @@ window.LAB_DATA = {
     },
     {
       "title": "HE-Friendly Algorithm for Privacy-Preserving SVM Training",
-      "authors": "Saerom Park, Junyoung Byun, Joohee Lee, Jung-Hee Choen and Jaewook Lee",
+      "topics": ["privacy"],
+      "authors": "Saerom Park, Junyoung Byun, Joohee Lee, Jung-Hee Choen, and Jaewook Lee",
       "venue": "IEEE Access",
       "year": 2020,
       "type": "Journal",
@@ -428,6 +492,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Semi-supervised Distributed Representation of documents for Sentiment Analysis",
+      "topics": ["learning"],
       "authors": "Saerom Park, Jaewook Lee, and Kyoungok Kim",
       "venue": "Neural Networks",
       "year": 2019,
@@ -438,6 +503,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Privacy- Preserving Support Vector Machine with Fully-Homomorphic Encryption",
+      "topics": ["privacy"],
       "authors": "Saerom Park, Jaeyun Kim, Joohee Lee, Junyoung Byun, Jung-Hee Cheon, and Jaewook Lee",
       "venue": "AAAI",
       "year": 2019,
@@ -448,6 +514,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Loss-driven Ensemble Deep Learning for Online Time Series Analysis",
+      "topics": ["learning"],
       "authors": "Hyungjin Ko, Jaewook Lee, Junyoung Byun, Bumho Son, and Saerom Park†",
       "venue": "Sustainability",
       "year": 2019,
@@ -458,6 +525,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Learning of indiscriminate distributions of document embeddings for domain adaptation",
+      "topics": ["learning"],
       "authors": "Saerom Park, Woojin Lee, and Jaewook Lee",
       "venue": "Intelligent Data Analysis",
       "year": 2019,
@@ -468,6 +536,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Learning Representative Exemplars Using Gaussian Process Regression",
+      "topics": ["learning"],
       "authors": "Youngdoo Son, Sujee Lee, Saerom Park, and Jaewook Lee",
       "venue": "Pattern Recognition",
       "year": 2018,
@@ -478,7 +547,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Defensive denoising methods against adversarial attack",
-      "authors": "Sungyoon Lee, Saerom Park and Jaewook Lee",
+      "topics": ["security"],
+      "authors": "Sungyoon Lee, Saerom Park, and Jaewook Lee",
       "venue": "KDD Workshop",
       "year": 2018,
       "type": "Conference",
@@ -488,7 +558,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Information-based Boundary Equilibrium Generative Adversarial Networks with Interpretable Representation Learning",
-      "authors": "Junghoon Hah, Jaewook Lee, Woojin Lee and Saerom Park†",
+      "topics": ["learning"],
+      "authors": "Junghoon Hah, Jaewook Lee, Woojin Lee, and Saerom Park†",
       "venue": "Computational Intelligence and Neuroscience",
       "year": 2018,
       "type": "Journal",
@@ -498,6 +569,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Instance Weighting Domain Adaptation Using Distance Kernel",
+      "topics": ["learning"],
       "authors": "Woojin Lee, Jaewook Lee, and Saerom Park†",
       "venue": "IEMS",
       "year": 2018,
@@ -508,6 +580,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Inductive ensemble clustering using kernel support matching",
+      "topics": ["learning"],
       "authors": "Saerom Park, Junghoon Hah, and Jaewook Lee",
       "venue": "Electronics Letters",
       "year": 2017,
@@ -518,6 +591,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Semi-supervised Document Embedding Adjusting Local Structure for Sentiment Analysis",
+      "topics": ["learning"],
       "authors": "Saerom Park, Jaewook Lee, Kyoungok Kim, and Huisu Jang",
       "venue": "WiML / NIPS",
       "year": 2016,
@@ -528,7 +602,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Semi-supervised Distributed Representations of Text Documents Reflecting Word Sentiments",
-      "authors": "Saerom Park, Jaewook Lee",
+      "topics": ["learning"],
+      "authors": "Saerom Park and Jaewook Lee",
       "venue": "2016 INFORMS Analytics Conference",
       "year": 2016,
       "type": "Conference",
@@ -538,6 +613,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Predicting Market Impact Costs Using Nonparametric Machine Learning Models",
+      "topics": ["learning"],
       "authors": "Saerom Park, Jaewook Lee, and Youngdoo Son",
       "venue": "PloS one",
       "year": 2016,
@@ -548,7 +624,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Analyzing market impact using nonparametric models",
-      "authors": "Saerom Park, Youngdoo Son, Jaewook Lee",
+      "topics": ["learning"],
+      "authors": "Saerom Park, Youngdoo Son, and Jaewook Lee",
       "venue": "Quantitative Methods in Finance 2015 Conference",
       "year": 2015,
       "type": "Conference",
@@ -558,6 +635,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Transfer of semi-supervised manifold learning for efficient sentiment analysis",
+      "topics": ["learning"],
       "authors": "Jaewook Lee and Saerom Park",
       "venue": "27th European Conference on Operational Research",
       "year": 2015,
@@ -568,6 +646,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Computing default probability using ensemble method",
+      "topics": ["learning"],
       "authors": "Youngdoo Son, Saerom Park, Hyeongmin Byun, and Jaewook Lee",
       "venue": "Asia Pacific Industrial Engineering & Management Systems Conference",
       "year": 2014,
@@ -577,8 +656,22 @@ window.LAB_DATA = {
       "translated": false
     },
     {
+      "title": "The Vulnerability of Multi-LoRA Merging to Backdoor Attacks",
+      "topics": [
+        "security"
+      ],
+      "authors": "Jieun Yun, Yugyeong Choi, Myeonggyun Lee†, Hyungrok Do†, and Saerom Park†",
+      "venue": "KIIE",
+      "year": 2026,
+      "type": "Conference",
+      "scope": "Domestic",
+      "selected": false,
+      "translated": false
+    },
+    {
       "title": "Defending Against Deepfake Generation from an Attacker–Defender Utility Perspective",
-      "authors": "Joonhyuk Baek, Jaeyun Kim, Wonjune Seo, Hoki Kim†, Saerom Park†",
+      "topics": ["security"],
+      "authors": "Joonhyuk Baek, Jaeyun Kim, Wonjune Seo, Hoki Kim†, and Saerom Park†",
       "venue": "KIIE",
       "year": 2026,
       "type": "Conference",
@@ -588,6 +681,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Effects of Generative Model Collapse on Demographic Fairness in Healthcare Data",
+      "topics": ["fairness"],
       "authors": "Jieun Yun and Saerom Park†",
       "venue": "KIIE",
       "year": 2025,
@@ -598,6 +692,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Measuring Synthetic Data Privacy in Small-Data Settings",
+      "topics": ["privacy"],
       "authors": "Yeseong Jung, Kiwan Kwon, and Saerom Park†",
       "venue": "KIIE",
       "year": 2025,
@@ -608,7 +703,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Bias and Fairness in Diffusion Autoencoders: Identity Removal through Latent Attacks",
-      "authors": "Joonhyuk Baek, Wonjune Seo, Saerom Park†",
+      "topics": ["fairness"],
+      "authors": "Joonhyuk Baek, Wonjune Seo, and Saerom Park†",
       "venue": "KIIE",
       "year": 2025,
       "type": "Conference",
@@ -618,7 +714,8 @@ window.LAB_DATA = {
     },
     {
       "title": "STFA: Style Trigger Visualization via GAN and Style Transfer Networks for Robust AI",
-      "authors": "Yeseong Jung, Jieun Yun, Joonhyuk Baek and Saerom Park†",
+      "topics": ["security"],
+      "authors": "Yeseong Jung, Jieun Yun, Joonhyuk Baek, and Saerom Park†",
       "venue": "KDMS",
       "year": 2024,
       "type": "Conference",
@@ -628,7 +725,8 @@ window.LAB_DATA = {
     },
     {
       "title": "Analyzing Identity-Preserving Regions in StarGAN Using ArcFace Embeddings",
-      "authors": "Joonhyuk Baek*, Wonjune Seo*, Saerom Park†",
+      "topics": ["learning"],
+      "authors": "Joonhyuk Baek*, Wonjune Seo*, and Saerom Park†",
       "venue": "KDMS",
       "year": 2024,
       "type": "Conference",
@@ -638,6 +736,7 @@ window.LAB_DATA = {
     },
     {
       "title": "Secure Training Support Vector Machine with Partial Sensitive Part",
+      "topics": ["privacy"],
       "authors": "Saerom Park",
       "venue": "Journal of The Korea Society of Computer and Information",
       "year": 2021,
@@ -648,6 +747,7 @@ window.LAB_DATA = {
     },
     {
       "title": "An Efficient Deep Learning Ensemble Using a Distribution of Label Embedding",
+      "topics": ["learning"],
       "authors": "Saerom Park",
       "venue": "Journal of The Korea Society of Computer and Information",
       "year": 2021,
@@ -700,6 +800,16 @@ window.LAB_DATA = {
     }
   ],
   "memories": [
+    {
+      "title": "Year-End Dinner at Professor Park’s Home",
+      "date": "Winter 2026 · Lab life",
+      "description": "We wrapped up 2026 together.",
+      "photos": [
+        "assets/year-end-2026-2.jpg",
+        "assets/year-end-2026-pizza.jpg",
+        "assets/year-end-2026-4.jpg"
+      ]
+    },
     {
       "title": "KIIE Conference",
       "date": "Fall 2026 · Busan, South Korea",
